@@ -1,0 +1,296 @@
+:root{
+    --pc:#041221;
+    --ac:#D8A348;
+    --bc:#f8f0e3;
+    --tc:white;
+}
+
+body{
+    margin: 0px;
+}
+
+a{
+    text-decoration: none;
+    color: currentColor;
+}
+/* Navigation Bar */
+.nav-bar{
+    background-color: var(--pc);
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 50px;
+    color: var(--tc);
+    height: 60px;
+}
+
+.nav-section{
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 60%;
+}
+
+.nav-opt{
+    transition: 1s ease;
+    width: 15%;
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    border-bottom: 1px solid #d8a34800;
+}
+
+.nav-opt:hover{
+    color: #D8A348;
+    border-bottom: 1px solid #D8A348;
+}
+
+.nav-button{
+    background-color: var(--ac);
+    border: none;
+    height: 65%;
+    border-radius: 50px;
+    font-size: 16px;
+    color: cham;
+    padding: 0px 20px;
+}
+
+/* Homa page Banner */
+.home-page-banner{
+    height: 550px;
+    background: url(assets/image_28338aaf.png) no-repeat right;
+    background: 
+        linear-gradient(to right, rgba(4, 18, 33, 1) 0%, rgba(4, 18, 33, 0.7) 25%, rgba(4, 18, 33, 0) 100%),
+        url(assets/image_28338aaf.png) no-repeat right;
+    /* border: 1px solid red; */
+}
+
+.main-banner{
+    height: 100%;
+    color: white;
+    padding: 0px 100px;
+    font-size: 30px;
+}
+
+.main-banner h1{
+    margin: 0px;
+}
+
+.banner-button{
+    display: flex;
+    gap: 20px;
+}
+
+.banner-button-a{
+    height:50px;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 15px;
+    border: none;
+    background-color: #D8A348;
+    color: white;
+    width: 300px;
+}
+
+.banner-button-b{
+    height:50px;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 15px;
+    border: 1px solid white;
+    background-color: #ffffff00;
+    color: white;
+    width: 300px;
+}
+
+.country-bar{
+    border: 1px solid beige;
+    background-color: #041221;
+    color: white;
+    border-radius: 15px;
+    position: relative;
+    top: 70px;
+    height: 50px;
+    display: flex;
+    /* gap: 20px; */
+    justify-content: space-around;
+    padding: 15px 30px;
+}
+
+.country-section{
+    /* border: 1px solid blue; */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+}
+
+.country-section img{
+    height: 30px;
+    border-radius: 10px;
+}
+
+/* Home Page Services */
+.home-page-services{
+    /* border: 1px solid black; */
+}
+
+.home-page-services-title{
+    margin-top: 50px;
+    text-align: center;
+}
+
+.home-page-service-cards-row{
+    display: flex;
+    padding: 15px 100px;
+    justify-content: center;
+    gap: 50px;
+}
+
+.hps-card{
+    text-align: center;
+    width: 300px;
+    font-size: 15px;
+    background-color: rgb(249, 251, 242);
+    padding: 20px 10px;
+    border-radius: 15px;
+}
+
+.hps-card img{
+    height: 150px;
+    border-radius: 50%;
+}
+
+/* Special Banenr */
+.home-page-ausbildung-banner{
+    background-color: rgb(249, 251, 242);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    margin: 100px auto;
+    width: 1240px;
+    justify-content:center;
+    gap: 10px;
+
+}
+
+.hpab-img{
+    height: 100%;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+}
+
+.hpab-title{
+    font-size: 17px;
+}
+
+.hpab-details{
+    text-align: center;
+}
+
+/* Custom Bullet List Container */
+.custom-bullet-list {
+    list-style: none;     /* Removes the default bullet or broken image style */
+    padding: 0;           /* Resets default browser padding */
+    margin: 0 0 20px 0;   /* Adds spacing below the list before the button */
+}
+
+/* Individual List Items */
+.custom-bullet-list li {
+    display: flex;
+    align-items: center;  /* Vertically aligns the checkmark and text perfectly */
+    gap: 12px;            /* Controls the exact space between the icon and text */
+    font-size: 18px;      /* Adjust font size as needed */
+    margin-bottom: 12px;  /* Spacing between each list item */
+    color: #333;          /* Dark gray text color for better readability against light backgrounds */
+}
+
+/* Injecting the Checkmark Custom Icon */
+.custom-bullet-list li::before {
+    content: "";
+    display: inline-block;
+    width: 20px;          /* Set the exact width of your checkmark */
+    height: 20px;         /* Set the exact height of your checkmark */
+    background-image: url('assets/check.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    flex-shrink: 0;       /* Prevents the image from shrinking if text wraps to a new line */
+}
+
+.hpab-button{
+    width: 90%;
+    height: 35px;
+    font-size: 15px;
+    border-radius: 15px;
+    border: none;
+    background-color: var(--pc);
+    color: white;
+}
+
+/* Number Secion */
+.numbers-section{
+    background-color:beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.numbers-row{
+    border: 1px solid black;
+    width: 40%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.numbers-row-card{
+    border: 1px solid red;
+    text-align: center;
+}
+
+/* Footer */
+footer{
+    background-color: var(--pc);
+    color:white;
+    margin-top: 20px;
+    padding-top: 20px;
+}
+
+.footer-head{
+    text-align: center;
+}
+
+.footer-button{
+    padding: 0px 20px;
+    height: 35px;
+    background-color: var(--sc);
+    border: none;
+    border-radius: 15px;
+    color: white;
+}
+
+.footer-main{
+    margin: 50px 200px 0px;
+    display: flex;
+    justify-content:space-between;
+}
+
+.footer-main-section img{
+    width: 100%;
+}
+.social-media-strip{
+    display: flex;
+    justify-content: space-around;
+}
+
+.social-media-strip img{
+    height: 25px;
+    border-radius: 50%;
+}
+
+.footer-foot{
+    display: flex;
+    justify-content: space-around;
+}
